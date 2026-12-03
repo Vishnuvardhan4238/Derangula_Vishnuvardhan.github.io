@@ -1,0 +1,30 @@
+{
+  "name": "derangula-vishnuvardhan-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "resume": "node scripts/make-resume.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.3.0",
+    "framer-motion": "^12.23.12",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^5.0.3",
+    "pdfkit": "^0.17.2",
+    "tailwindcss": "^4.1.14",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.7"
+  }
+}
